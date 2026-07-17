@@ -5,8 +5,6 @@
  * Fully commented for VS Code workspace beginners.
  * ==========================================================================
  */
-
-// Wait for the browser to fully parse the HTML document before running our script
 document.addEventListener("DOMContentLoaded", () => {
   
   // 1. CONFIGURATION & CONSTANTS
@@ -94,7 +92,7 @@ document.addEventListener("DOMContentLoaded", () => {
         `;
       }
 
-      // Add a special success class from our CSS to change the button color to emerald green
+  
       btn.classList.add("success-copied");
 
       // Restore the button's original label, icon, and colors after 2 seconds
@@ -116,14 +114,12 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // 4. EVENT LISTENERS
-  // Bind the copy functionality to the click event of both buttons
+
   if (copyCardBtn) {
     copyCardBtn.addEventListener("click", () => {
       copyEmailToClipboard(copyCardBtn);
     });
   }
-
-  // Bind the interactive email detail block to also trigger the copy action
   const emailDetailTrigger = document.getElementById("email-detail-trigger");
   if (emailDetailTrigger) {
     emailDetailTrigger.addEventListener("click", () => {
