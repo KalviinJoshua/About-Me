@@ -58,10 +58,3 @@ Download directly from the portfolio website.
 - **GitHub:** https://github.com/KalviinJoshua
 
 ---
-
-## ⭐ Future Improvements
-
-- Dark Mode
-- Animations
-- More Project Cards
-- Blog Section
