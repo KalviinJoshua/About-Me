@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>D. Kalviin Joshua | Web Development Intern</title>
+  
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Custom JavaScript (runs after DOM elements are parsed) -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="site-header">
+    <div class="header-container">
+      <span class="logo">DevPortfolio</span>
+      
+      <nav class="main-nav">
+        <a class="nav-link active" href="#">Profile</a>
+        <div class="nav-icons">
+          <!-- Code/Tech Icon -->
+          <button class="icon-button" aria-label="Code Portfolio">
+            <svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </button>
+          
+          <!-- User/Profile Icon -->
+          <button class="icon-button" aria-label="About Me">
+            <svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </button>
+        </div>
+      </nav>
+      
+      <!-- Copy Email Button for Mobile Header -->
+      <button class="header-copy-btn" id="copy-email-top">Copy Email</button>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="main-content">
+    <section class="profile-section">
+      <!-- Image Modal -->
+    <div id="imageModal" class="image-modal">
+        <span class="close-image">&times;</span>
+
+        <img
+            class="modal-image"
+            src="photo.jpg"
+            alt="Profile">
+    </div>
+      <div class="profile-card">
+
+        
+        <!-- LEFT COLUMN: Profile & Identity (Solid Teal Background) -->
+        <div class="card-left-col">
+          <!-- Profile Image Container -->
+          <div class="photo-container">
+            <div class="photo-border"></div>
+            
+            <img
+            class="profile-photo"
+            id="profilePhoto"
+            src="photo.jpg"
+            alt="D. Kalviin Joshua">
+          </div>
+
+          <!-- 1. Name Section -->
+          <!-- ======================================================= -->
+          <!-- SECTION: Name (h1) -->
+          <div class="identity">
+            <h1 class="profile-name">D. Kalviin Joshua</h1>
+            <p class="profile-title">Web Development Intern</p>
+          </div>
+          <!-- ======================================================= -->
+
+          <!-- Social Link Buttons -->
+          <div class="social-links">
+            <!-- Requirement: Placeholder href="#" can be updated with real links -->
+            <a class="social-btn" href="https://github.com/KalviinJoshua" target="_blank" rel="noopener noreferrer" title="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+            </a>
+            <a class="social-btn" href="https://www.linkedin.com/in/kalviinjoshua?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN: Professional Details -->
+        <div class="card-right-col">
+          <!-- 2. About Me Section -->
+          <!-- ======================================================= -->
+          <!-- SECTION: About Me -->
+          <div class="about-section">
+            <h2 class="section-label">About Me</h2>
+            <p class="about-text">
+              I am a Computer Science Engineering student at SRM Institute of Science and Technology with an interest in Full Stack Development, AI applications, and Cloud Computing. I enjoy building practical web applications using React, JavaScript, Python, Java, and MySQL. Recently, I have worked on AI-powered content generation tools, stock analysis dashboards, and Google Cloud projects while continuously improving my problem-solving and software engineering skills.
+            </p>
+          </div>
+          <!-- ======================================================= -->
+           <!-- SECTION: Education -->
+            <div class="education-section">
+              <h2 class="section-label">Education</h2>
+              <div class="education-card">
+                <h3>SRM Institute of Science and Technology</h3>
+                <p class="edu-degree">B.Tech in Computer Science Engineering</p>
+                <div class="edu-details">
+                  <span>2025 – 2029</span>
+                  <span>CGPA: 9.8</span>
+                </div>
+              </div>
+            </div>
+          <!-- ======================================================= -->
+          <!-- ======================================================= -->
+<!-- SECTION: Projects -->
+<div class="projects-section">
+  <h2 class="section-label">Projects</h2>
+
+  <div class="project-card">
+    <h3>Repurpose AI</h3>
+    <p>
+      AI-powered content repurposing application that transforms long-form
+      content into LinkedIn posts, X threads, Instagram captions and more.
+    </p>
+    <div class="project-tech">
+      <span>React</span>
+      <span>Gemini API</span>
+      <span>Node.js</span>
+    </div>
+    <a href="https://github.com/KalviinJoshua/Repurpose"
+       target="_blank"
+       class="project-link">
+       View Project →
+    </a>
+  </div>
+
+  <div class="project-card">
+    <h3>Pole Vault Stock Analyzer</h3>
+    <p>
+      Stock market dashboard with technical indicators,
+      watchlists and interactive charts.
+    </p>
+    <div class="project-tech">
+      <span>JavaScript</span>
+      <span>MySQL</span>
+      <span>Lightweight Charts</span>
+    </div>
+    <a href="https://github.com/KalviinJoshua/Project-Pole-Vault-3"
+    target="_blank"
+    class="project-link">
+    View Project →
+  </a>
+</div>
+  <div class="project-card">
+    <h3>Kanban Task Manager</h3>
+    <p>
+      Responsive task management application supporting drag-and-drop workflow.
+    </p>
+    <div class="project-tech">
+      <span>React</span>
+      <span>JavaScript</span>
+      <span>CSS</span>
+    </div>
+    <a href="https://github.com/KalviinJoshua/kanban-task-manager"
+    target="_blank"
+    class="project-link">
+    View Project →
+  </a>
+  </div>
+  <div class="project-card">
+    <h3>Gold Bill Calculator</h3>
+    <p>
+      Web application for calculating gold prices and generating bills.
+    </p>
+    <div class="project-tech">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+    </div>
+    <a href="YOUR_GITHUB_LINK"
+    target="_blank"
+    class="project-link">
+    View Project →
+  </a>
+  </div>
+</div>
+<!-- ======================================================= -->
+          <!-- 3. Skills Section -->
+          <!-- ======================================================= -->
+          <!-- SECTION: Skills -->
+          <div class="skills-section">
+            <h2 class="section-label">Skills</h2>
+            <div class="skills-list">
+              <span class="skill-badge">HTML</span>
+              <span class="skill-badge">CSS</span>
+              <span class="skill-badge">JavaScript</span>
+              <span class="skill-badge">React</span>
+              <span class="skill-badge">Python</span>
+              <span class="skill-badge">Java</span>
+              <span class="skill-badge">C</span>
+              <span class="skill-badge">C++</span>
+              <span class="skill-badge">MySQL</span>
+              <span class="skill-badge">Git</span>
+              <span class="skill-badge">GitHub</span>
+              <span class="skill-badge">Node.js</span>
+              <span class="skill-badge">Express.js</span>
+              <span class="skill-badge">Spring Boot</span>
+              <span class="skill-badge">REST APIs</span>
+              <span class="skill-badge">Google Cloud</span>
+              <span class="skill-badge">Gemini AI</span>
+              <span class="skill-badge">Vertex AI</span>
+              <span class="skill-badge">Responsive Design</span>
+            </div>
+
+          </div>
+          <!-- ======================================================= -->
+
+          <!-- 4. Contact Details Section -->
+          <!-- ======================================================= -->
+          <!-- SECTION: Contact Details -->
+          <div class="contact-section">
+            <h2 class="section-label">Contact Details</h2>
+            
+            <div class="contact-layout">
+              <!-- Contact Info Block (interactive, copies email) -->
+              <button class="contact-detail-block" id="email-detail-trigger" aria-label="Copy Email Address">
+                <div class="contact-icon-wrapper">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </div>
+                <div class="contact-detail-text">
+                  <p class="contact-detail-title">Email</p>
+                  <p class="contact-detail-value">kalviinjoshua747@gmail.com</p>
+                </div>
+              </button>
+              
+              <div class="contact-divider"></div>
+
+              <!-- Copy Email Primary Button -->
+              <button class="contact-btn" id="copy-email-btn">
+                <span class="btn-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                </span>
+                <span class="btn-text">Copy Email</span>
+              </button>
+              <a href="/D_Kalviin_Joshua_Resume.pdf" download
+              class="contact-btn resume-btn">
+              <span class="btn-icon">
+                📄
+              </span>
+              <span class="btn-text">
+                Download Resume
+              </span>
+            </a>
+            </div>
+          </div>
+          <!-- ======================================================= -->
+        </div>
+
+          <!-- ======================================================= -->
+
+        </div>
+
+        <!-- Copied to Clipboard Notification Toast -->
+        <div class="toast-notification" id="copy-toast">
+          <svg class="toast-check-icon" fill="currentColor" viewBox="0 0 20 20">
+            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+          </svg>
+          <span class="toast-text">Email copied to clipboard!</span>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <span class="footer-copyright">© 2026 D. Kalviin Joshua</span>
+      <span class="footer-copyright">Built using HTML • CSS • JavaScript</span>
+
+      <div class="footer-links">
+        <a class="footer-link" href="https://github.com/KalviinJoshua" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="footer-link" href="https://www.linkedin.com/in/kalviinjoshua?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="footer-link" href="#" target="_blank" rel="noopener noreferrer">Portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

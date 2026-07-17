@@ -1,0 +1,911 @@
+/* ==========================================================================
+   D. Kalviin Joshua - Web Portfolio Stylesheet
+   Theme: Geometric Balance
+   For: Beginner Web Development Assignment
+   Written in Plain CSS (No CDNs, No build tools, No tailwind required)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. ROOT VARIABLES (CSS Variables for clean theme management)
+   -------------------------------------------------------------------------- */
+
+
+html{
+    scroll-behavior:smooth;
+} 
+:root {
+  /* Brand Color Palette - Geometric Balance Theme */
+  --color-primary: #0d9488;              /* Vibrant Teal for left column background & actions */
+  --color-primary-hover: #0f766e;        /* Dark Teal for button hover states */
+  --color-primary-light: #f0fdfa;        /* Faint Teal for badges */
+  --color-accent: #0f766e;               /* Accent for badges and interactive borders */
+  
+  /* Neutral Color Palette */
+  --color-bg: #f8fafc;                   /* Soft slate-50 background */
+  --color-surface: #ffffff;              /* Pure white for card backgrounds */
+  --color-surface-muted: #f1f5f9;        /* Light grey for headers & footers (slate-100) */
+  --color-border: #e2e8f0;               /* Subtle border grey (slate-200) */
+  --color-toast-bg: #0f172a;             /* Dark Slate-900 for toast alerts */
+  --color-toast-text: #ffffff;           /* Crisp white for toast alerts */
+
+  /* Typography Colors */
+  --text-main: #0f172a;                  /* Slate-900 for dark text elements */
+  --text-muted: #475569;                 /* Slate-600 for descriptive paragraphs */
+  --text-light: #94a3b8;                 /* Slate-400 for metadata & subtitles */
+  
+  /* Fonts & Sizing */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 24px;                      /* Large 24px border radius for geometric balance */
+  --radius-full: 9999px;
+  
+  /* Layout constraints */
+  --container-max-width:1600px;        /* Adjusted for two-column card alignment */
+}
+
+/* ==========================================================
+   EDUCATION SECTION
+========================================================== */
+
+.education-section{
+    margin-bottom:2.5rem;
+}
+
+.education-card{
+    background:#fff;
+    border:1px solid var(--color-border);
+    border-left:5px solid var(--color-primary);
+    border-radius:12px;
+    padding:20px;
+    transition:.3s ease;
+}
+
+.education-card:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 24px rgba(0,0,0,.08);
+}
+
+.education-card h3{
+    font-size:1.1rem;
+    margin-bottom:6px;
+    color:var(--text-main);
+}
+
+.edu-degree{
+    color:var(--text-muted);
+    font-weight:500;
+    margin-bottom:14px;
+}
+
+.edu-details{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    font-weight:600;
+    color:var(--color-primary);
+}
+
+
+/* ==========================================================
+   PROJECTS SECTION
+========================================================== */
+
+.projects-section{
+    margin-bottom:2.5rem;
+}
+
+.project-card{
+    background:#fff;
+    border:1px solid var(--color-border);
+    border-radius:12px;
+    padding:22px;
+    margin-bottom:15px;
+    transition:.3s ease;
+}
+
+.project-card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 15px 30px rgba(0,0,0,.08);
+    border-color:var(--color-primary);
+}
+
+.project-card h3{
+    margin-bottom:10px;
+    color:var(--text-main);
+    font-size:1.15rem;
+}
+
+.project-card p{
+    color:var(--text-muted);
+    line-height:1.7;
+    margin-bottom:16px;
+}
+
+/* ==========================================================
+   PROJECT TECH TAGS
+========================================================== */
+
+.project-tech{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:18px;
+}
+
+.project-tech span{
+    background:var(--color-primary-light);
+    color:var(--color-primary-hover);
+    border:1px solid #ccfbf1;
+    padding:6px 14px;
+    border-radius:999px;
+    font-size:.82rem;
+    font-weight:600;
+}
+
+/* ==========================================================
+   PROJECT BUTTONS
+========================================================== */
+
+.project-link{
+    display:inline-block;
+    padding:10px 18px;
+    background:var(--color-primary);
+    color:#fff;
+    border-radius:8px;
+    font-weight:600;
+    transition:.3s ease;
+}
+.project-link:hover{
+    background:var(--color-primary-hover);
+    transform:translateY(-2px);
+}
+
+
+/* ==========================================================
+   RESUME BUTTON
+========================================================== */
+.contact-btn{
+width:220px;
+height:58px;
+padding:0;
+display:flex;
+justify-content:center;
+align-items:center;
+gap:10px;
+}
+/* ==========================================================
+   CLICKABLE PROFILE PHOTO
+========================================================== */
+
+.photo-container{
+    position: relative;
+    width:190px;
+    height:190px;
+    margin:40px auto 35px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.profile-photo{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid white;
+    transition:.3s;
+}
+
+.photo-container:hover .profile-photo:not(.modal-image){
+    transform:scale(1.05);
+}
+
+/* ==========================================================
+   MOBILE RESPONSIVE
+========================================================== */
+
+@media (max-width:768px){
+
+    .edu-details{
+        flex-direction:column;
+        gap:8px;
+    }
+
+    .project-tech{
+        gap:8px;
+    }
+
+    .project-link{
+        width:100%;
+        text-align:center;
+    }
+
+    
+
+}
+
+/* --------------------------------------------------------------------------
+   2. RESET & BASE STYLES
+   -------------------------------------------------------------------------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--text-main);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+/* --------------------------------------------------------------------------
+   3. SITE HEADER & NAVIGATION
+   -------------------------------------------------------------------------- */
+.site-header {
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  height: 64px;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  letter-spacing: -0.02em;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.nav-link {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  padding-bottom: 4px;
+}
+
+.nav-link.active {
+  color: var(--color-primary);
+  border-bottom: 2px solid var(--color-primary);
+}
+
+.nav-icons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.icon-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-muted);
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.icon-button:hover {
+  background-color: var(--color-surface-muted);
+  color: var(--color-primary);
+}
+
+/* Copy Email button for Mobile header */
+.header-copy-btn {
+  display: none;
+  background: none;
+  border: 1px solid var(--color-primary);
+  color: var(--color-primary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 6px 20px;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.header-copy-btn:hover {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.header-copy-btn:active {
+  transform: scale(0.95);
+}
+
+/* --------------------------------------------------------------------------
+   4. MAIN LAYOUT
+   -------------------------------------------------------------------------- */
+.main-content{
+display:flex;
+align-items:flex-start;
+justify-content:center;
+padding:40px 20px;
+}
+.profile-section {
+  width: 100%;
+}
+
+/* --------------------------------------------------------------------------
+   5. PROFILE CARD COMPONENT - TWO-COLUMN SPLIT (Geometric Balance)
+   -------------------------------------------------------------------------- */
+.profile-card{
+    background:var(--color-surface);
+
+    border-radius:24px;
+    border:1px solid var(--color-border);
+
+    display:flex;
+
+    flex-direction:row;
+
+    align-items:stretch;
+
+    overflow:hidden;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.08);
+}
+
+.profile-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 35px 60px -15px rgba(15, 23, 42, 0.25);
+}
+/* ===========================
+   IMAGE MODAL
+=========================== */
+
+.image-modal{
+    display:none;
+    position:fixed;
+    inset:0;
+
+    /* Lighter overlay instead of dark black */
+    background:rgba(0,0,0,.35);
+
+    /* Slight blur for a modern look */
+    backdrop-filter:blur(4px);
+    -webkit-backdrop-filter:blur(4px);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:9999;
+
+    opacity:0;
+    visibility:hidden;
+    transition:opacity .25s ease, visibility .25s ease;
+}
+
+.image-modal.show{
+    opacity:1;
+    visibility:visible;
+}
+
+.modal-image{
+
+    width:380px;
+    max-width:90vw;
+
+    height:auto;
+    max-height:75vh;
+
+    object-fit:cover;
+
+    border-radius:16px;
+
+    border:4px solid #fff;
+
+    background:#fff;
+
+    box-shadow:0 25px 60px rgba(0,0,0,.25);
+
+    animation:zoomIn .25s ease;
+}
+
+.close-image{
+
+    position:absolute;
+
+    top:30px;
+    right:35px;
+
+    width:42px;
+    height:42px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.15);
+
+    color:#fff;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:28px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.25s;
+}
+
+.close-image:hover{
+
+    background:#fff;
+    color:#111;
+
+    transform:scale(1.1);
+
+}
+
+.profile-photo{
+    cursor:pointer;
+}
+
+@keyframes zoomIn{
+
+    from{
+        transform:scale(.85);
+        opacity:0;
+    }
+
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+
+}
+
+/* LEFT COLUMN: Profile & Identity */
+.card-left-col{
+width:340px;
+flex-shrink:0;
+background:var(--color-primary);
+display:flex;
+flex-direction:column;
+align-items:center;
+padding:50px 30px;
+}
+
+/* RIGHT COLUMN: Professional Details (White Background) */
+.card-right-col{
+flex:1;
+padding:55px;
+display:flex;
+flex-direction:column;
+}
+
+/* Responsive grid layout for Tablets/Desktops */
+@media (min-width:768px){
+.profile-card{
+display:flex;
+flex-direction:row;
+}
+}
+
+/* --------------------------------------------------------------------------
+   6. LEFT COLUMN ELEMENTS (Teal Column Styling)
+   -------------------------------------------------------------------------- */
+
+
+.photo-border{
+    position:absolute;
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:5px solid rgba(255,255,255,.25);
+}
+
+
+/* Identity / Name typography */
+.profile-name{
+    font-size:2.5rem;
+    font-weight:700;
+    line-height:1.2;
+    margin:20px 0 10px;
+    color:white;
+}
+.profile-name{
+    margin-top:30px;
+    margin-bottom:15px;
+}
+
+.profile-title {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #ccfbf1; /* soft teal-100 placeholder */
+  margin-bottom: 60px;
+}
+
+/* Social link buttons style in Left Column */
+.social-links {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.social-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: rgba(255, 255, 255, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  background-color: transparent;
+}
+
+.social-btn:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-color: #ffffff;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.social-btn:active {
+  transform: scale(0.95);
+}
+
+/* --------------------------------------------------------------------------
+   7. RIGHT COLUMN ELEMENTS (Content Column Styling)
+   -------------------------------------------------------------------------- */
+
+/* Section Outer Constraints */
+.about-section, .skills-section, .contact-section {
+  margin-bottom: 2.5rem;
+}
+
+.contact-section {
+  margin-bottom: 0; /* Let it sit tight at the bottom of the card */
+}
+
+/* Section Header Labels */
+.section-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-light); /* slate-400 */
+  text-transform: uppercase;
+  letter-spacing: 0.2em; /* tracking-[0.2em] */
+  margin-bottom: 1rem;
+}
+
+/* About Section Text */
+.about-text {
+  font-size: 1.125rem; /* text-lg */
+  line-height: 1.75;
+  color: var(--text-muted); /* slate-600 */
+}
+.about-text{
+max-width:none;
+width: 100%;
+font-size:20px;
+line-height:1.9;
+}
+
+/* Skills Badges styling */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  
+  gap:5px;
+}
+
+.skill-badge {
+  background-color: var(--color-primary-light); /* teal-50 */
+  color: var(--color-primary-hover); /* teal-700 */
+  font-size: 0.875rem; /* text-sm */
+  font-weight: 600;
+  padding: 6px 16px;
+  border-radius: var(--radius-full);
+  border: 1px solid #ccfbf1; /* teal-100 border */
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+  transition: all 0.2s ease;
+  cursor: default;
+}
+
+.skill-badge:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px -1px rgba(13, 148, 136, 0.15);
+}
+
+/* --------------------------------------------------------------------------
+   8. CONTACT AREA & CTA BUTTONS
+   -------------------------------------------------------------------------- */
+.contact-layout{
+display:flex;
+align-items:center;
+justify-content:flex-start;
+gap:18px;
+flex-wrap:nowrap;
+}
+
+
+
+/* Contact Info Item Trigger Card */
+.contact-detail-block {
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  display: flex;
+  width:360px;
+  align-items: center;
+  padding: 0.5rem;
+  border-radius: var(--radius-md);
+  transition: background-color 0.2s ease;
+}
+
+.contact-detail-block:hover {
+  background-color: var(--color-surface-muted);
+}
+
+.contact-icon-wrapper {
+  width: 48px;
+  height: 48px;
+  background-color: var(--color-surface-muted);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 1rem;
+  color: var(--text-muted);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.contact-detail-block:hover .contact-icon-wrapper {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.contact-detail-title {
+  font-size: 0.75rem;
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+.contact-detail-value {
+  font-size: 0.95rem;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+/* Vertical Divider */
+.contact-divider {
+  display: none;
+  width: 1px;
+  height: 60px;
+  background-color: var(--color-border);
+}
+
+@media (min-width: 640px) {
+  .contact-divider {
+    display: block;
+  }
+}
+
+/* Copy Email CTA Button */
+.contact-btn {
+  background-color: var(--color-primary);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  padding: 12px 32px;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  box-shadow: 0 10px 15px -3px rgba(13, 148, 136, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.contact-btn:hover {
+  background-color: var(--color-primary-hover);
+  box-shadow: 0 15px 20px -3px rgba(13, 148, 136, 0.35);
+  transform: translateY(-1px);
+}
+
+.contact-btn:active {
+  transform: scale(0.97);
+}
+
+.contact-btn.success-copied {
+  background-color: #059669; /* Emerald Green */
+  box-shadow: 0 10px 15px -3px rgba(5, 150, 105, 0.25);
+}
+
+/* Icon Sizing inside SVG */
+.icon {
+  width: 20px;
+  height: 20px;
+  stroke-width: 2;
+  vertical-align: middle;
+}
+
+/* --------------------------------------------------------------------------
+   9. TOAST NOTIFICATION (Perfect match to Geometric Balance specs)
+   -------------------------------------------------------------------------- */
+.toast-notification {
+  position: absolute; /* Place relative to the card */
+  bottom: 24px;
+  right: 24px;
+  background-color: var(--color-toast-bg); /* Slate-900 */
+  color: var(--color-toast-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 12px 20px;
+  border-radius: var(--radius-sm); /* Standard rectangular rounded corners */
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+  z-index: 99;
+}
+
+.toast-notification.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.toast-check-icon {
+  width: 20px;
+  height: 20px;
+  color: #2dd4bf; /* Teal Accent checkmark */
+}
+
+/* --------------------------------------------------------------------------
+   10. SITE FOOTER
+   -------------------------------------------------------------------------- */
+.site-footer {
+  background-color: var(--color-surface-muted);
+  border-top: 1px solid var(--color-border);
+  padding: 1.5rem 0;
+  margin-top: auto;
+}
+
+.footer-container {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.footer-copyright {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--text-light);
+  text-transform: uppercase;
+}
+
+.footer-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.footer-link {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  position: relative;
+}
+
+.footer-link:hover {
+  color: var(--color-primary);
+}
+
+.footer-link::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 1px;
+  bottom: -2px;
+  left: 0;
+  background-color: var(--color-primary);
+  transform-origin: bottom right;
+  transition: transform 0.25s ease-out;
+}
+
+.footer-link:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+/* --------------------------------------------------------------------------
+   11. ANIMATIONS
+   -------------------------------------------------------------------------- */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   12. RESPONSIVE DESIGN
+   -------------------------------------------------------------------------- */
+@media (max-width: 767px) {
+  .main-nav {
+    display: none; /* Hide standard nav list on mobile screen sizes */
+  }
+  
+  .header-copy-btn {
+    display: block; /* Show quick Copy Email button instead */
+  }
+  
+  
+  .toast-notification {
+    left: 24px; /* On mobile, span across near bottom instead of just bottom-right */
+    text-align: center;
+    justify-content: center;
+  }
+}
+
+
+
+
+.about-section,
+.education-section,
+.skills-section,
+.projects-section{
+margin-bottom:40px;
+}
+.contact-section{
+margin-top:10px;
+margin-bottom:0;
+width:100%;
+}
