@@ -1,20 +1,67 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🌐 D. Kalviin Joshua - Portfolio
 
-# Run and deploy your AI Studio app
+A personal portfolio website showcasing my projects, technical skills, certifications, and resume.
 
-This contains everything you need to run your app locally.
+## 🚀 Live Demo
 
-View your app in AI Studio: https://ai.studio/apps/8f1de3e6-da8c-4da9-a061-e0dff6b76f0e
+Coming Soon
 
-## Run Locally
+## 📸 Portfolio Preview
 
-**Prerequisites:**  Node.js
+![Portfolio Home](assets/1.png)
 
+![Portfolio Projects](assets/2.png)
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+---
+
+## ✨ Features
+
+- Responsive Portfolio Website
+- About Me Section
+- Skills & Technologies
+- Education
+- Projects Showcase
+- Download Resume
+- Contact Information
+- Profile Image Lightbox
+
+---
+
+## 🛠 Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- Vite
+
+---
+
+## 📂 Projects Featured
+
+- Repurpose AI
+- Pole Vault Stock Analyzer
+- Kanban Task Manager
+- Gold Bill Calculator
+
+---
+
+## 📄 Resume
+
+Download directly from the portfolio website.
+
+---
+
+## 📬 Contact
+
+- **Email:** kalviinjoshua747@gmail.com
+- **LinkedIn:** https://linkedin.com/in/your-profile
+- **GitHub:** https://github.com/KalviinJoshua
+
+---
+
+## ⭐ Future Improvements
+
+- Dark Mode
+- Animations
+- More Project Cards
+- Blog Section
