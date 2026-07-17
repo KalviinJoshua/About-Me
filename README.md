@@ -1,10 +1,13 @@
 # 🌐 D. Kalviin Joshua - Portfolio
 
-A personal portfolio website showcasing my projects, technical skills, certifications, and resume.
+A personal portfolio showcasing my projects, skills, and resume.
 
 ## 🚀 Live Demo
 
-Coming Soon
+🌍 **Portfolio Website:**  
+https://kalviinjoshua.github.io/About-Me/
+
+---
 
 ## 📸 Portfolio Preview
 
@@ -17,11 +20,11 @@ Coming Soon
 ## ✨ Features
 
 - Responsive Portfolio Website
-- About Me Section
-- Skills & Technologies
+- About Me
 - Education
-- Projects Showcase
-- Download Resume
+- Skills
+- Project Showcase
+- Resume Download
 - Contact Information
 - Profile Image Lightbox
 
@@ -36,25 +39,25 @@ Coming Soon
 
 ---
 
-## 📂 Projects Featured
+## 📂 Featured Projects
 
-- Repurpose AI
-- Pole Vault Stock Analyzer
-- Kanban Task Manager
-- Gold Bill Calculator
+- 🤖 **Repurpose AI** – AI-powered content repurposing platform.
+- 📈 **Pole Vault Stock Analyzer** – Stock analysis dashboard with technical indicators.
+- 📋 **Kanban Task Manager** – Drag-and-drop task management application.
+- 🧮 **Gold Bill Calculator** – Gold price and billing calculator.
 
 ---
 
 ## 📄 Resume
 
-Download directly from the portfolio website.
+📥 **Download:**  
+[Kalviin_Joshua_Resume.pdf](Kalviin_Joshua_Resume.pdf)
 
 ---
 
 ## 📬 Contact
 
-- **Email:** kalviinjoshua747@gmail.com
-- **LinkedIn:** https://linkedin.com/in/your-profile
-- **GitHub:** https://github.com/KalviinJoshua
-
----
+- 📧 **Email:** kalviinjoshua747@gmail.com
+- 💼 **LinkedIn:** https://www.linkedin.com/in/kalviinjoshua
+- 🐙 **GitHub:** https://github.com/KalviinJoshua
+- 🌐 **Portfolio:** https://kalviinjoshua.github.io/About-Me/
